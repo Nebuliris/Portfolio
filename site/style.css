@@ -489,6 +489,18 @@ td {
   }
 }
 
+@media (max-height: 700px) {
+  main {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  .panneau {
+    overflow: visible;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .intro,
   [data-panneau="parametres"] {
