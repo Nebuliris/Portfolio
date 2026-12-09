@@ -210,8 +210,7 @@ h1 {
   width: 120px;
   height: 120px;
   border-radius: 50%;
-  background: url(nebula.webp) 80% 30% / 360px auto;
-  filter: saturate(0.8) brightness(0.95);
+  background: url(portrait.webp) center / cover;
   box-shadow: 0 0 0 4px var(--nuit), 0 0 0 5px var(--encre), 0 0 0 9px var(--nuit), 0 0 0 10px var(--trait);
 }
 
@@ -380,7 +379,6 @@ td {
   .medaillon {
     width: 72px;
     height: 72px;
-    background-size: 220px auto;
   }
 
   .lettrine::first-letter {

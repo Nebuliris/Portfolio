@@ -15,6 +15,7 @@ Plain HTML, CSS and JavaScript, no framework.
 │   ├── style.css
 │   ├── script.js
 │   ├── nebula.webp
+│   ├── portrait.webp
 │   ├── og-image.png
 │   ├── favicon.*, apple-touch-icon.png
 │   ├── robots.txt
