@@ -478,7 +478,8 @@ td {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .intro {
+  .intro,
+  [data-panneau="parametres"] {
     display: none;
   }
 }
