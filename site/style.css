@@ -385,6 +385,14 @@ td {
 }
 
 @media (max-width: 680px) {
+  .panneau {
+    scrollbar-width: none;
+  }
+
+  .panneau::-webkit-scrollbar {
+    display: none;
+  }
+
   .reticule {
     width: 90vw;
     height: 90vw;
