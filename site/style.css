@@ -340,6 +340,32 @@ td {
   color: var(--pale);
 }
 
+.deja-venu .intro {
+  display: none;
+}
+
+.reglage {
+  text-align: center;
+  font-style: italic;
+  color: var(--pale);
+  margin-top: 16px;
+}
+
+.revoir {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 22px;
+  border: 1px solid rgba(235, 227, 208, 0.5);
+  border-radius: 3px;
+  font-family: var(--titre);
+  letter-spacing: 0.06em;
+}
+
+.revoir:hover {
+  border-color: var(--ambre);
+  color: var(--ambre);
+}
+
 .lettre {
   text-align: center;
   font-style: italic;

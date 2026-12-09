@@ -58,7 +58,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
+<script>if (localStorage.getItem('voyage')) document.documentElement.classList.add('deja-venu');</script>
 </head>
 <body>
 
@@ -92,6 +93,7 @@
     <button class="actif" data-panneau="objets">Objets</button>
     <button data-panneau="journal">Journal</button>
     <button data-panneau="instruments">Instruments</button>
+    <button data-panneau="parametres">Paramètres</button>
   </nav>
 
   <section class="panneau" id="objets">
@@ -181,6 +183,11 @@
       <dd><i>Maitrise :</i> Linux, Nginx, auto-hébergement, réseau</dd>
     </dl>
   </section>
+
+  <section class="panneau" id="parametres" hidden>
+    <p class="reglage">Après ta première visite, le site s'ouvre directement sur le catalogue.</p>
+    <button class="revoir">Revivre l'animation</button>
+  </section>
   	<p class="lettre">Une idée, une question, un projet ? Écris-moi :</p>
 	<ul class="liens">
       <li><a href="https://github.com/Nebuliris">GitHub</a></li>
@@ -190,6 +197,6 @@
 </main>
 <footer>
 </footer>
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
