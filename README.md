@@ -2,7 +2,7 @@
 
 Source code of [nebuliris.fr](https://nebuliris.fr), my personal portfolio.
 
-The site opens on a telescope eyepiece pointed at the Iris Nebula (NGC 7023). The "Voyager dans mon univers" button zooms into it, then the page becomes the *Catalogue Nebuliris*: an old-style star atlas listing my projects, background and skills in tabs.
+The site opens on a telescope eyepiece pointed at the Iris Nebula (NGC 7023). The "Voyager dans mon univers" button zooms into it, then the page becomes the *Catalogue Nebuliris*: an old-style star atlas listing my projects, background and skills in tabs. The browser remembers the visit, so later visits open straight on the catalogue; the "Paramètres" tab can replay the intro.
 
 Plain HTML, CSS and JavaScript, no framework.
 
