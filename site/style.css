@@ -65,8 +65,8 @@ button {
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 44vmin;
-  height: 44vmin;
+  width: 68vmin;
+  height: 68vmin;
   transform: translate(-50%, -50%);
   border: 1px solid rgba(235, 227, 208, 0.2);
   border-radius: 50%;
@@ -97,6 +97,7 @@ button {
   position: absolute;
   left: 50%;
   top: 50%;
+  width: 100%;
   transform: translate(-50%, -50%);
   text-align: center;
   font-style: italic;
@@ -384,6 +385,16 @@ td {
 }
 
 @media (max-width: 680px) {
+  .reticule {
+    width: 90vw;
+    height: 90vw;
+  }
+
+  .voyager {
+    white-space: nowrap;
+    padding: 10px 16px;
+  }
+
   main {
     padding: 16px 14px 12px;
   }
