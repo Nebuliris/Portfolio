@@ -1,24 +1,29 @@
 # Nebuliris — Portfolio
 
-Source code of [nebuliris.fr](https://nebuliris.fr), my personal portfolio: projects, background, skills and contact.
+Source code of [nebuliris.fr](https://nebuliris.fr), my personal portfolio.
 
-A static site (HTML, CSS, vanilla JavaScript) with a starry background inspired by the Iris Nebula (NGC 7023).
+The site opens on a telescope eyepiece pointed at the Iris Nebula (NGC 7023). The "Voyager dans mon univers" button zooms into it, then the page becomes the *Catalogue Nebuliris*: an old-style star atlas listing my projects, background and skills in tabs.
+
+Plain HTML, CSS and JavaScript, no framework.
 
 ## Structure
 
 ```
 .
-├── site/                       # Everything that is served
+├── site/
 │   ├── index.html
 │   ├── style.css
-│   ├── script.js               # Stars, shooting stars, nav, reveal animations
-│   ├── nebula.webp             # Generated nebula background
-│   ├── og-image.png            # Link preview image
+│   ├── script.js
+│   ├── nebula.webp
+│   ├── og-image.png
 │   ├── favicon.*, apple-touch-icon.png
 │   ├── robots.txt
 │   └── sitemap.xml
-└── docker-compose.yml          # nginx container serving ./site
+└── docker-compose.yml
 ```
+
+- `site/` is everything that is served.
+- `docker-compose.yml` runs an nginx container serving `./site`.
 
 ## Run locally
 
@@ -26,10 +31,8 @@ A static site (HTML, CSS, vanilla JavaScript) with a starry background inspired 
 docker compose up -d
 ```
 
-The site is then available at http://localhost:8080.
-
-Without Docker, opening `site/index.html` in a browser is enough.
+Then open http://localhost:8080. Without Docker, opening `site/index.html` in a browser is enough.
 
 ## Notes
 
-- `style.css` and `script.js` are loaded with a `?v=` version query so a CDN cache picks up changes. Bump it after editing them.
+`style.css` and `script.js` are loaded with a `?v=` query so the CDN cache picks up changes. Bump it after editing them.

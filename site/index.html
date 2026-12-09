@@ -2,12 +2,12 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Iris (Nebuliris) — Développeuse indépendante</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iris Violle - Développeuse indépendante</title>
 <meta name="description" content="Iris (Nebuliris), développeuse indépendante : création de sites web, logiciels et bots Discord sur mesure. Découvrez mes projets, mon parcours et contactez-moi.">
 <meta name="author" content="Iris (Nebuliris)">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#0b0908">
+<meta name="theme-color" content="#0e1118">
 <link rel="canonical" href="https://nebuliris.fr/">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png?v=202612090231">
@@ -15,7 +15,6 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=202612090231">
 
-<!-- aperçu quand le lien est partagé (Discord, réseaux, messageries) -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Nebuliris">
@@ -28,7 +27,6 @@
 <meta property="og:image:alt" content="Iris · Nebuliris, développeuse indépendante">
 <meta name="twitter:card" content="summary_large_image">
 
-<!-- données structurées pour Google -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -43,239 +41,155 @@
       "jobTitle": "Développeuse indépendante",
       "description": "Développeuse indépendante : sites web, logiciels et bots Discord sur mesure.",
       "knowsAbout": ["Développement web", "Python", "JavaScript", "HTML", "CSS", "Bots Discord", "Docker", "Linux"],
-      "sameAs": [
-        "https://github.com/Nebuliris",
-        "https://www.instagram.com/nebuliris/"
-      ]
+      "sameAs": ["https://github.com/Nebuliris", "https://www.instagram.com/nebuliris/"]
     },
     {
       "@type": "WebSite",
       "@id": "https://nebuliris.fr/#site",
       "url": "https://nebuliris.fr/",
       "name": "Nebuliris",
-      "alternateName": "Iris — Portfolio",
       "inLanguage": "fr-FR",
       "author": { "@id": "https://nebuliris.fr/#iris" }
     }
   ]
 }
 </script>
-<link rel="stylesheet" href="style.css?v=202612090321">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
-  <div class="nebula-field" aria-hidden="true"></div>
-  <div class="stars" id="stars" aria-hidden="true"></div>
+<div class="intro">
+  <div class="ciel"></div>
+  <div class="bord"></div>
+  <div class="reticule"></div>
+  <div class="bonjour">
+    <p class="nom">Iris Violle.</p>
+    <p>observation en cours…</p>
+    <button class="voyager">Voyager dans mon univers</button>
+  </div>
+  <p class="coordonnees">NGC 7023 · RA 21h01m · Dec +68°10′</p>
+  <div class="fondu"></div>
+</div>
 
-  <header class="nav">
-    <a href="#top" class="logo">nebuliris<span>.</span></a>
-    <nav>
-      <a href="#projects">Projets</a>
-      <a href="#journey">Parcours</a>
-      <a href="#skills">Stack</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<main>
+
+  <header class="entete">
+    <p class="tome">Relevé des objets observés · Tome I · 2024 – 2026</p>
+    <h1>Catalogue Nebuliris</h1>
+    <p class="auteur">tenu par Iris Violle, développeuse indépendante</p>
   </header>
 
-  <main id="top">
+  <section class="presentation">
+    <div class="medaillon" role="img" aria-label="La nébuleuse de l'Iris, NGC 7023"></div>
+    <p class="lettrine">Je conçois des sites web, des logiciels et des bots Discord sur mesure. Ce catalogue rassemble ce que j'ai construit, avec pour chaque objet sa date, sa nature et son état actuel. Certains sont stables, d'autres encore en formation.</p>
+  </section>
 
-    <!-- ===== HERO ===== -->
-    <section class="hero">
-      <span class="eyebrow">développeuse indépendante <span class="nowrap">· web &amp; logiciels</span></span>
-      <h1>Salut, moi c'est <span class="grad">Iris</span>.</h1>
-      <p class="tagline">
-        Je conçois des sites web, des logiciels et des bots Discord sur mesure,
-        avec soin et une vraie attention aux détails.
-      </p>
-      <p class="intro">
-        Ici, c'est un peu mon monde : un petit coin de ciel où je range ce que je construis,
-        ce que j'apprends et le chemin parcouru jusqu'ici.
-      </p>
-      <div class="cta">
-        <a href="#projects" class="btn primary">Voir mes projets</a>
-        <a href="#contact" class="btn">Me contacter</a>
-      </div>
-    </section>
+  <nav class="onglets">
+    <button class="actif" data-panneau="objets">Objets</button>
+    <button data-panneau="journal">Journal</button>
+    <button data-panneau="instruments">Instruments</button>
+  </nav>
 
-    <!-- ===== PROJETS ===== -->
-    <section id="projects" class="section reveal">
-      <h2><span class="num">01</span> Projets</h2>
-      <div class="grid">
+  <section class="panneau" id="objets">
+    <table>
+      <thead>
+        <tr><th>N°</th><th>Objet</th><th>Nature</th><th>Année</th><th>État</th><th>Remarques</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="numero">NB 001</td>
+          <td class="objet">EchoTchat</td>
+          <td class="nature">Messagerie</td>
+          <td>2026</td>
+          <td class="etat">En formation</td>
+          <td class="remarque">Une messagerie simple et légère.</td>
+        </tr>
+		<tr>
+          <td class="numero">NB 002</td>
+          <td class="objet">Ce catalogue</td>
+          <td class="nature">Site</td>
+          <td>2026</td>
+          <td class="etat">Variable</td>
+          <td class="remarque">Fait en HTML, CSS et JavaScript.</td>
+        </tr>
+        <tr>
+          <td class="numero">NB 003</td>
+          <td class="objet">Wake API</td>
+          <td class="nature">API</td>
+          <td>2026</td>
+          <td class="etat">Stable</td>
+          <td class="remarque">Une petite API pour allumer mon PC à distance.</td>
+        </tr>
+		<tr>
+          <td class="numero">NB 004</td>
+          <td class="objet"><a href="https://github.com/Nebuliris/discord-alter-bot">Alter Bot</a></td>
+          <td class="nature">Bot Discord</td>
+          <td>2026</td>
+          <td class="etat">Stable</td>
+          <td class="remarque">Pour les systèmes pluriels, chaque alter a ses messages republiés à son nom.</td>
+        </tr>
+		<tr>
+          <td class="numero">NB 005</td>
+          <td class="objet">Homelab</td>
+          <td class="nature">Serveur</td>
+          <td>2025</td>
+          <td class="etat">Stable</td>
+          <td class="remarque">Mon serveur maison, où j'héberge mes projets.</td>
+        </tr>
+        <tr>
+          <td class="numero">NB 006</td>
+          <td class="objet"><a href="https://github.com/Nebuliris/yams-but-project">Yams</a></td>
+          <td class="nature">Jeu &amp; site</td>
+          <td>2024</td>
+          <td class="etat">Stable</td>
+          <td class="remarque">Le Yams dans un terminal en C#, et un site qui affiche le résumé des parties.</td>
+        </tr>
+		<tr>
+          <td class="numero">NB 007</td>
+          <td class="objet">Bots Discord</td>
+          <td class="nature">Bots</td>
+          <td>2022</td>
+          <td class="etat">Stables</td>
+          <td class="remarque">Plusieurs bots sur mesure pour différents serveurs et communautés.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
 
-        <article class="card">
-          <div class="card-top">
-            <span class="emoji" aria-hidden="true">🎭</span>
-            <div class="title-block">
-              <h3>Alter Bot</h3>
-              <span class="badge academic">Projet Perso</span>
-            </div>
-          </div>
-          <p>
-            Bot Discord pour les systèmes pluriels : chaque alter a son nom, son avatar et sa couleur,
-            et les messages sont republiés à son nom via webhook. Tout passe par des commandes
-            slash et des formulaires, avec <code>/switch</code> pour changer qui est au front.
-          </p>
-          <a class="card-link" href="https://github.com/Nebuliris/discord-alter-bot" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 2.87-.39c.97 0 1.95.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.73.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.66.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-            Voir sur GitHub
-          </a>
-          <ul class="tags"><li>Python</li><li>discord.py</li><li>SQLite</li></ul>
-        </article>
+  <section class="panneau" id="journal" hidden>
+    <div class="journal">
+      <p><b>2027.</b> Objectif : repasser le concours de l'École 42, mieux préparée et avec une année de projets en plus.</p>
+      <p><b>Aujourd'hui.</b> Développeuse indépendante. Je réalise des projets web et des logiciels pour mes clients et pour moi.</p>
+      <p><b>Été 2026.</b> Première tentative de la piscine de 42.</p>
+      <p><b>2025.</b> Service civique chez ZupdeCo, aide aux devoirs auprès d'élèves.</p>
+      <p><b>2024 – 2025.</b> Trois mois de BUT Informatique, avant d'arrêter pour chercher une voie qui me correspond mieux.</p>
+      <p><b>2024.</b> Bac STI2D, mention Bien.</p>
+    </div>
+  </section>
 
-        <article class="card">
-          <div class="card-top">
-            <span class="emoji" aria-hidden="true">💬</span>
-            <div class="title-block">
-              <h3>EchoTchat</h3>
-              <span class="badge wip">En conception</span>
-            </div>
-          </div>
-          <p>
-            Une messagerie instantanée pensée pour être simple et légère : rejoindre une
-            discussion, écrire, et voir les messages de chacun arriver en direct.
-            L'interface web est faite main, le serveur qui relaie les messages
-            est en cours de construction.
-          </p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <span class="emoji" aria-hidden="true">🎲</span>
-            <div class="title-block">
-              <h3>Yams</h3>
-              <span class="badge academic">Projet Académique</span>
-            </div>
-          </div>
-          <p>
-            Projet du BUT Informatique : le jeu du Yams jouable dans le terminal, qui exporte
-            chaque partie en JSON, et un site web pour en afficher le résumé avec des dés et des thèmes.
-          </p>
-          <div class="card-links">
-            <a class="card-link" href="https://nebuliris.github.io/yams-but-project/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-              Voir le site
-            </a>
-            <a class="card-link" href="https://github.com/Nebuliris/yams-but-project" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 2.87-.39c.97 0 1.95.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.73.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.66.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-              Voir sur GitHub
-            </a>
-          </div>
-          <ul class="tags"><li>C#</li><li>JSON</li><li>HTML / CSS</li><li>JavaScript</li></ul>
-        </article>
-
-      </div>
-
-      <h3 class="sub">Autres projets</h3>
-      <ul class="mini">
-        <li>
-          <span class="emoji" aria-hidden="true">🤖</span>
-          <div><strong>Bots Discord</strong><span>Plusieurs bots sur mesure pour différents serveurs et communautés.</span></div>
-        </li>
-        <li>
-          <span class="emoji" aria-hidden="true">⚡</span>
-          <div><strong>Wake API</strong><span>Une petite API pour allumer mon PC à distance.</span></div>
-        </li>
-        <li>
-          <span class="emoji" aria-hidden="true">🛰️</span>
-          <div><strong>Homelab</strong><span>Mon serveur maison, où j'héberge mes projets.</span></div>
-        </li>
-        <li>
-          <span class="emoji" aria-hidden="true">🌌</span>
-          <div><strong>Ce portfolio</strong><span>Fait main en HTML, CSS et JS, sans framework.</span></div>
-        </li>
-      </ul>
-
-    </section>
-
-    <!-- ===== PARCOURS ===== -->
-    <section id="journey" class="section reveal">
-      <h2><span class="num">02</span> Parcours</h2>
-      <ol class="timeline">
-
-        <li class="tl-item next">
-          <span class="tl-date">2027 · objectif</span>
-          <h3>Repasser le concours de l'École 42</h3>
-          <p>Retenter la piscine, mieux préparée et avec une année de projets en plus.</p>
-        </li>
-
-        <li class="tl-item now">
-          <span class="tl-date">Aujourd'hui <span class="badge">en cours</span></span>
-          <h3>Développeuse indépendante</h3>
-          <p>Je réalise des projets web et des logiciels pour mes clients et pour moi.</p>
-        </li>
-
-        <li class="tl-item">
-          <span class="tl-date">Été 2026</span>
-          <h3>Concours de l'École 42</h3>
-          <p>Première tentative de la piscine de 42.</p>
-        </li>
-
-        <li class="tl-item">
-          <span class="tl-date">2025</span>
-          <h3>Service civique · ZupdeCo</h3>
-          <p>Aide aux devoirs auprès d'élèves.</p>
-        </li>
-
-        <li class="tl-item">
-          <span class="tl-date">2024 – 2025</span>
-          <h3>BUT Informatique</h3>
-          <p>Trois mois de BUT avant d'arrêter pour chercher une voie qui me correspond mieux.</p>
-        </li>
-
-        <li class="tl-item">
-          <span class="tl-date">2024</span>
-          <h3>Bac STI2D · mention Bien</h3>
-          <p>Baccalauréat technologique Sciences et Technologies de l'Industrie et du Développement Durable.</p>
-        </li>
-
-      </ol>
-    </section>
-
-    <!-- ===== STACK ===== -->
-    <section id="skills" class="section reveal">
-      <h2><span class="num">03</span> Stack</h2>
-      <div class="skills">
-        <div>
-          <h4>Langages</h4>
-          <ul class="tags"><li>Python</li><li>JavaScript</li><li>Bash</li><li>HTML / CSS</li><li class="learning">C#</li><li class="learning">C</li></ul>
-          <p class="learning-note"><span aria-hidden="true"></span> en cours d'apprentissage</p>
-        </div>
-        <div>
-          <h4>Outils</h4>
-          <ul class="tags"><li>Docker</li><li>Git</li><li>FastAPI</li><li>disnake</li></ul>
-        </div>
-        <div>
-          <h4>Infra</h4>
-          <ul class="tags"><li>Linux</li><li>Nginx</li><li>Self-hosting</li><li>Réseau</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== CONTACT ===== -->
-    <section id="contact" class="section reveal contact">
-      <h2><span class="num">04</span> Contact</h2>
-      <p class="tagline">Une idée, une question, un projet ? Passe me voir :</p>
-      <div class="links">
-        <a href="https://github.com/Nebuliris" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 2.87-.39c.97 0 1.95.13 2.87.39 2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.73.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.66.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-          GitHub
-        </a>
-        <a href="https://discord.com/users/908030631076823050" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 5.36A18.6 18.6 0 0 0 15.6 4a13 13 0 0 0-.6 1.24 17.3 17.3 0 0 0-5 0A13 13 0 0 0 9.4 4a18.5 18.5 0 0 0-4.72 1.36C1.9 8.7 1.2 11.94 1.5 15.13a18.7 18.7 0 0 0 5.1 2.5c.4-.55.76-1.14 1.06-1.76-.58-.21-1.14-.47-1.66-.78.14-.1.28-.2.4-.31a13.4 13.4 0 0 0 11.2 0c.14.11.27.21.4.31-.53.31-1.09.57-1.67.78.3.62.66 1.21 1.06 1.76a18.65 18.65 0 0 0 5.1-2.5c.36-3.68-.6-6.9-2.67-9.77ZM8.68 13.6c-.79 0-1.44-.71-1.44-1.58 0-.87.63-1.58 1.44-1.58.82 0 1.46.72 1.44 1.58 0 .87-.62 1.58-1.44 1.58Zm6.64 0c-.79 0-1.44-.71-1.44-1.58 0-.87.63-1.58 1.44-1.58.82 0 1.46.72 1.44 1.58 0 .87-.62 1.58-1.44 1.58Z"/></svg>
-          Discord
-        </a>
-        <a href="https://www.instagram.com/nebuliris/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23a3.7 3.7 0 0 1-.9 1.38c-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16Zm0 1.98c-3.15 0-3.5.01-4.73.07-.97.04-1.5.2-1.85.34-.46.18-.79.4-1.14.75-.35.35-.56.68-.75 1.14-.14.35-.3.88-.34 1.85-.06 1.23-.07 1.58-.07 4.73s.01 3.5.07 4.73c.04.97.2 1.5.34 1.85.18.46.4.79.75 1.14.35.35.68.56 1.14.75.35.14.88.3 1.85.34 1.23.06 1.58.07 4.73.07s3.5-.01 4.73-.07c.97-.04 1.5-.2 1.85-.34.46-.18.79-.4 1.14-.75.35-.35.56-.68.75-1.14.14-.35.3-.88.34-1.85.06-1.23.07-1.58.07-4.73s-.01-3.5-.07-4.73c-.04-.97-.2-1.5-.34-1.85a2.96 2.96 0 0 0-.75-1.14 2.96 2.96 0 0 0-1.14-.75c-.35-.14-.88-.3-1.85-.34-1.23-.06-1.58-.07-4.73-.07Zm0 3.37a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Zm0 1.98a3.52 3.52 0 1 0 0 7.04 3.52 3.52 0 0 0 0-7.04Zm5.72-2.2a1.29 1.29 0 1 1-2.57 0 1.29 1.29 0 0 1 2.57 0Z"/></svg>
-          Instagram
-        </a>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>nebuliris.fr · <span id="year"></span></footer>
-
-  <script src="script.js?v=202612090230"></script>
+  <section class="panneau" id="instruments" hidden>
+    <dl class="instruments">
+      <dt>Langages</dt>
+      <dd><i>Maitrise :</i> Python, JavaScript, Bash, HTML / CSS <br><i>En cours d'apprentissage :</i> C#, C</dd>
+      <dt>Outils</dt>
+      <dd><i>Maitrise :</i> Docker, Git, FastAPI, disnake</dd>
+      <dt>Infra</dt>
+      <dd><i>Maitrise :</i> Linux, Nginx, auto-hébergement, réseau</dd>
+    </dl>
+  </section>
+  	<p class="lettre">Une idée, une question, un projet ? Écris-moi :</p>
+	<ul class="liens">
+      <li><a href="https://github.com/Nebuliris">GitHub</a></li>
+      <li><a href="https://discord.com/users/908030631076823050">Discord</a></li>
+      <li><a href="https://www.instagram.com/nebuliris/">Instagram</a></li>
+    </ul>
+</main>
+<footer>
+</footer>
+<script src="script.js?v=2"></script>
 </body>
 </html>
