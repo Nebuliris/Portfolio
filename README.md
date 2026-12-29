@@ -34,6 +34,10 @@ docker compose up -d
 
 Then open http://localhost:8080. Without Docker, opening `site/index.html` in a browser is enough.
 
+## Support
+
+If you like my work, you can [buy me a coffee](https://buymeacoffee.com/nebuliris) ☕
+
 ## Notes
 
 `style.css` and `script.js` are loaded with a `?v=` query so the CDN cache picks up changes. Bump it after editing them.
